@@ -1,0 +1,8 @@
+platform,platform_service_id,canonical_service_id
+netscout,service-A,svc-A
+thousandeyes,Service A,svc-A
+corvil,service_a,svc-A
+
+netscout,service-B,svc-B
+thousandeyes,svc-B,svc-B
+corvil,service-b,svc-B

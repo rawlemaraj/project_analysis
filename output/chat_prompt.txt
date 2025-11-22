@@ -1,0 +1,14 @@
+Service correlation summary:
+
+Service svc-B, metric latency_ms: netscout vs thousandeyes -> pearson=0.9994399285904836, spearman=0.9999999999999999, lag_hours=0, samples=24
+Service svc-B, metric loss_pct: netscout vs thousandeyes -> pearson=0.9987735088213392, spearman=0.99934246568233, lag_hours=0, samples=24
+Service svc-A, metric latency_ms: netscout vs thousandeyes -> pearson=0.9993435172881531, spearman=0.9999999999999999, lag_hours=0, samples=24
+Service svc-A, metric loss_pct: netscout vs thousandeyes -> pearson=0.9893612887933216, spearman=0.9851105994856477, lag_hours=0, samples=24
+Service svc-B, metric latency_ms: netscout vs corvil -> pearson=0.9983446633260963, spearman=0.9999999999999999, lag_hours=0, samples=24
+Service svc-B, metric loss_pct: netscout vs corvil -> pearson=0.9837625473054733, spearman=0.9780480123280727, lag_hours=0, samples=24
+Service svc-A, metric latency_ms: netscout vs corvil -> pearson=0.9992143123153094, spearman=0.9999999999999999, lag_hours=0, samples=24
+Service svc-A, metric loss_pct: netscout vs corvil -> pearson=0.9929963989442211, spearman=0.994524843544008, lag_hours=0, samples=24
+Service svc-B, metric latency_ms: thousandeyes vs corvil -> pearson=0.9992095342246244, spearman=0.9999999999999999, lag_hours=0, samples=24
+Service svc-B, metric loss_pct: thousandeyes vs corvil -> pearson=0.9852750742407594, spearman=0.9793505871382664, lag_hours=0, samples=24
+Service svc-A, metric latency_ms: thousandeyes vs corvil -> pearson=0.9995863232086748, spearman=0.9999999999999999, lag_hours=0, samples=24
+Service svc-A, metric loss_pct: thousandeyes vs corvil -> pearson=0.9917737854369272, spearman=0.992552050101481, lag_hours=0, samples=24
